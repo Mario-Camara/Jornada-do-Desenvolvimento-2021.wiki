@@ -10,22 +10,22 @@ Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinh
 
 <>|Arduino UNO|Edukit Redfox|Franzininho-WiFi|ESP32 DevKit V1
 ---|---|---|---|---
-Corrente|40 mA||<220 mA|220 mA
-Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
-Módulo|||[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|[ESP-WROOM-32](https://www.espressif.com/en/products/modules/esp32)
-Arquitetura(bits)|8||32|32
-Clock (MHz)|16||240|160-240
-Bluetooth|Não||Não|Clássico e BLE
-WiFi (b,g,n)|Não||Sim|Sim
-SRAM (KBytes)|2||320|512
-EEPROM (KBytes)|1||128|448
-Flash|32 KB|||**4**, 8 ou 16 MB
+Corrente|40 mA/pin|40 mA/pin|<220 mA|220 mA
+Microcontrolador|ATmega328P|ATmega328|Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
+Módulo||Arduino Nano V3|[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|[ESP-WROOM-32](https://www.espressif.com/en/products/modules/esp32)
+Arquitetura(bits)|8|8|32|32
+Clock (MHz)|16|16|240|160-240
+Bluetooth|Não|Não|Não|Clássico e BLE
+WiFi (b,g,n)|Não|Não|Sim|Sim
+SRAM (KBytes)|2|2|320|512
+EEPROM (KBytes)|1|1|128|448
+Flash|32 KB|32 KB||**4**, 8 ou 16 MB
 Qtde pinos|||40|30-36
-GPIO|**22** ou 14||36|**25 (todos PWM)** ou ?34-36?
+GPIO|**22** ou 14|14 (dig) e 8 (ana)|36|**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18
 Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
-Rcs adicionais||Sigfox|Led RGB|
+Rcs adicionais||Sigfox (HT32SX)|Led RGB|
 
 
 ### 1.2 Pinagem da placa de desenvolvimento
@@ -35,7 +35,7 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso 
 
 ***
 
-## 2. PROPOSTA DE PROJETO
+## 2. PROPOSTAS DE PROJETO
 (em elaboração)
 ***
 

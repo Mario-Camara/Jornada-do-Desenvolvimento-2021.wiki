@@ -3,6 +3,9 @@
 ***
 
 ## 1. INFORMAÇÕES BÁSICAS
+
+## 1.1 COMPARATIVO
+
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais, de modo a conhecer os recursos que se dispõe. Esta é a proposta da tabela a seguir:
 
 <>|Arduino UNO|Edukit Redfox|Franzininho WiFi|ESP32 DevKit V1
@@ -24,8 +27,9 @@ ADC|6|||18
 Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
 Rcs adicionais||Sigfox|Led RGB|
 
+## 1.2 PINOUT
 
-Outra informação crucial é o **pinout** da placa de desenvolvimento.
+Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso Franzinho-WiFi.
 ![Pinagem](https://github.com/Mario-Camara/Jornada-do-Desenvolvimento-2021/blob/main/Pinagem_Franzininho-WiFi.jpg?raw=true)
 
 ***

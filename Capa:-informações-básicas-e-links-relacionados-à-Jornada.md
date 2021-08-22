@@ -22,6 +22,9 @@ ADC|6|||18
 Interfaces|SPI, I2C e UART|||SPI, I2C, UART, I2S e CAN
 
 
+Outra informação crucial é o **pinout** da placa de desenvolvimento.
+
+
 ***
 
 ## 2. LINKS RELACIONADOS À JORNADA

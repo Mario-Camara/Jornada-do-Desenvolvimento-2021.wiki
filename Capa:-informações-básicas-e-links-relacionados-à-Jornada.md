@@ -5,7 +5,7 @@
 ## 1. INFORMAÇÕES BÁSICAS
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais, de modo a conhecer os recursos que se dispõe. Esta é a proposta da tabela a seguir:
 
-|Arduino Uno|Edukit Redfox|Franzininho WiFi|ESP32
+<>|Arduino Uno|Edukit Redfox|Franzininho WiFi|ESP32
 ---|---|---|---|---
 Corrente||||
 Núcleo||||

@@ -25,7 +25,7 @@ GPIO|**22** ou 14|14 (dig) e 8 (ana)|36|**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18
 Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
-Rcs adicionais na placa Dev||Sigfox (HT32SX)|Led RGB|
+Rcs adicionais na placa de desenvolvimento||Sigfox (HT32SX)|Led RGB|
 
 
 ### 1.2 Pinagem da placa de desenvolvimento

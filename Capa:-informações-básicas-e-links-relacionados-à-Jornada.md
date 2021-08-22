@@ -37,7 +37,13 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso 
 
 
 ## 2. PROPOSTAS DE PROJETO
-(em elaboração)
+
+### 2.1 Link para lista dos projetos selecionados
+(Até 4 Set: avaliação das propostas)
+
+### 2.2 Este projeto
+(Em elaboração: **"gestão e medição de consumo de gás"*)
+
 ***
   
 

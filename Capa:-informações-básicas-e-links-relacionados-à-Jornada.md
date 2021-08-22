@@ -12,7 +12,7 @@ Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core 32-bit LX6
 Arquitetura(bits)|8||32|32
 Clock (MHz)|16||240|160-240
 Bluetooth|Não||Não|Clássico e BLE
-WiFi (b,g,n)|Não|||Sim
+WiFi (b,g,n)|Não||Sim|Sim
 SRAM (KBytes)|2||320|520
 EEPROM (KBytes)|1||128|448
 Flash|32 KB|||**4 MB** ou ?16?

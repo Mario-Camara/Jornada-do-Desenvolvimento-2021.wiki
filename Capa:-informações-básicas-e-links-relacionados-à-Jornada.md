@@ -8,18 +8,18 @@ Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinh
 <>|Arduino UNO|Edukit Redfox|Franzininho WiFi|ESP32
 ---|---|---|---|---
 Corrente|40 mA|||220 mA
-Processador|ATmega328P|||Xtensa® Dual-Core 32-bit LX6
-Arquitetura(bits)|8|||32
-Clock (MHz)|16|||160-240
+Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core 32-bit LX6
+Arquitetura(bits)|8||32|32
+Clock (MHz)|16||240|160-240
 Bluetooth|Não|||Clássico e BLE
 WiFi (b,g,n)|Não|||Sim
-SRAM (KBytes)|2|||520
-EEPROM (KBytes)|1|||448
+SRAM (KBytes)|2||320|520
+EEPROM (KBytes)|1||128|448
 Flash|32 KB|||**4 MB** ou ?16?
 GPIO|**22** ou 14|||**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18
-Interfaces|SPI, I2C e UART|||SPI, I2C, UART, I2S e CAN
+Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
 
 
 Outra informação crucial é o **pinout** da placa de desenvolvimento.

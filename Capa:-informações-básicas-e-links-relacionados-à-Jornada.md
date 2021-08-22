@@ -43,6 +43,7 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso 
 
 - [Resumo da PRIMEIRA ETAPA com vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
+- Concurso Cultural. Não perca de vista o [Regulamento](https://www.newtoncbraga.com.br/arquivos/regulamento.pdf). 
 - [Franzininho-WiFi](https://www.embarcados.com.br/franzininho-wifi/)
 - [Github Franzininho-WiFi](https://github.com/Franzininho/Franzininho-WIFI)
 - Livro: [IoT SigFox com Edukit RedFox](https://www.curtocircuito.com.br/kit-livro-iot-sigfox-com-edukit-redfox.html)

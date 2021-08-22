@@ -48,4 +48,4 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso 
 - Livro: [IoT SigFox com Edukit RedFox](https://www.curtocircuito.com.br/kit-livro-iot-sigfox-com-edukit-redfox.html)
 - Livro: [Desenvolvendo Projetos Eletrônicos no Brasil](https://play.google.com/store/books/details/Newton_C_Braga_Desenvolvendo_Projetos_Eletr%C3%B4nicos?id=Nb86EAAAQBAJ)
 - Revista: [Instituto NCB](https://www.newtoncbraga.com.br/index.php/component/finder/search.html?q=Revista+INCB+Eletr%C3%B4nica&Search=&t%5B%5D=790)
-- Ferramenta para desenho de placa (PCB layout) [KiCad](https://www.kicad.org/)
+- Ferramenta para desenho de placa (PCB layout): [KiCad](https://www.kicad.org/)

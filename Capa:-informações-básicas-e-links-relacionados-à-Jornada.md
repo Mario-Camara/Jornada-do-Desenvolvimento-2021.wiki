@@ -8,7 +8,7 @@
 
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais, de modo a conhecer os recursos que se dispõe. Esta é a proposta da tabela a seguir:
 
-<>|Arduino UNO|Edukit Redfox|Franzininho WiFi|ESP32 DevKit V1
+<>|Arduino UNO|Edukit Redfox|Franzininho-WiFi|ESP32 DevKit V1
 ---|---|---|---|---
 Corrente|40 mA||<220 mA|220 mA
 Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
@@ -39,5 +39,5 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso 
 
 - [Resumo da PRIMEIRA ETAPA com vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
-- [Franzininho WiFi](https://www.embarcados.com.br/franzininho-wifi/)
-- [Github Franzininho WiFi](https://github.com/Franzininho/Franzininho-WIFI)
+- [Franzininho-WiFi](https://www.embarcados.com.br/franzininho-wifi/)
+- [Github Franzininho-WiFi](https://github.com/Franzininho/Franzininho-WIFI)

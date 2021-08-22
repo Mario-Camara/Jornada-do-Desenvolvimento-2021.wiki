@@ -4,7 +4,7 @@
 
 ## 1. INFORMAÇÕES BÁSICAS
 
-## 1.1 Comparativo de recursos
+### 1.1 Comparativo de recursos
 
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais, de modo a conhecer os recursos que se dispõe. Esta é a proposta da tabela a seguir:
 
@@ -28,14 +28,18 @@ Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
 Rcs adicionais||Sigfox|Led RGB|
 
 
-## 1.2 Pinagem da placa de desenvolvimento
+### 1.2 Pinagem da placa de desenvolvimento
 
 Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso Franzinho-WiFi.
 ![Pinagem](https://github.com/Mario-Camara/Jornada-do-Desenvolvimento-2021/blob/main/Pinagem_Franzininho-WiFi.jpg?raw=true)
 
 ***
 
-## 2. LINKS RELACIONADOS À JORNADA
+## 2. PROPOSTA DE PROJETO
+(em elaboração)
+***
+
+## 3. LINKS RELACIONADOS À JORNADA
 
 - [Resumo da PRIMEIRA ETAPA com vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)

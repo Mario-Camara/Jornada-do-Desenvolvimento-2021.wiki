@@ -31,3 +31,4 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento.
 
 - [Resumo da PRIMEIRA ETAPA com vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
+- [Franzininho WiFi](https://www.embarcados.com.br/franzininho-wifi/)

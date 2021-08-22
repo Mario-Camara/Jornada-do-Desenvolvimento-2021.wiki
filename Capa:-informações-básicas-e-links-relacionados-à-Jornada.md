@@ -1,4 +1,4 @@
-# Welcome to the Jornada-do-Desenvolvimento-2021 wiki!
+# Bem-vindo à Jornada-do-Desenvolvimento-2021 wiki!
 
 ***
 

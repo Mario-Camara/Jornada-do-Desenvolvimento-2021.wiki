@@ -20,6 +20,7 @@ GPIO|**22** ou 14|||**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18
 Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
+Rcs adicionais||Sigfox|Led RGB|
 
 
 Outra informação crucial é o **pinout** da placa de desenvolvimento.

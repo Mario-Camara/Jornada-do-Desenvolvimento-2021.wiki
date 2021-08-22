@@ -16,7 +16,7 @@ WiFi (b,g,n)|Não||Sim|Sim
 SRAM (KBytes)|2||320|520
 EEPROM (KBytes)|1||128|448
 Flash|32 KB|||**4 MB** ou ?16?
-GPIO|**22** ou 14|||**25 (todos PWM)** ou ?34-36?
+GPIO|**22** ou 14||36|**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18
 Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
@@ -33,3 +33,4 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento.
 - [Resumo da PRIMEIRA ETAPA com vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
 - [Franzininho WiFi](https://www.embarcados.com.br/franzininho-wifi/)
+- [Github Franzininho WiFi](https://github.com/Franzininho/Franzininho-WIFI)

@@ -8,7 +8,7 @@ Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinh
 <>|Arduino UNO|Edukit Redfox|Franzininho WiFi|ESP32
 ---|---|---|---|---
 Corrente|40 mA||<220 mA|220 mA
-Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core 32-bit LX6
+Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
 Arquitetura(bits)|8||32|32
 Clock (MHz)|16||240|160-240
 Bluetooth|Não||Não|Clássico e BLE

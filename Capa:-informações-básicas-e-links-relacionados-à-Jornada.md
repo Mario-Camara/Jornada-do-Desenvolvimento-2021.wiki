@@ -42,7 +42,7 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, no caso 
 (Até 4 Set: avaliação das propostas)
 
 ### 2.2 Este projeto
-(Em elaboração: **"gestão e medição de consumo de gás"*)
+(Em elaboração: **"gestão e medição de consumo de gás"**)
 
 ***
   

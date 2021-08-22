@@ -24,7 +24,7 @@ Rcs adicionais||Sigfox|Led RGB|
 
 
 Outra informação crucial é o **pinout** da placa de desenvolvimento.
-
+![Pinagem](https://github.com/Mario-Camara/Jornada-do-Desenvolvimento-2021/blob/main/Pinagem_Franzininho-WiFi.jpg?raw=true)
 
 ***
 

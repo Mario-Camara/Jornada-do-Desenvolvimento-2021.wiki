@@ -20,7 +20,7 @@ WiFi (b,g,n)|Não|Não|Sim|Sim
 SRAM (KBytes)|2|2|320|512
 EEPROM (KBytes)|1|1|128|448
 Flash|32 KB|32 KB||**4**, 8 ou 16 MB
-Qtde pinos|||40|30-36
+Qtde pinos na placa|||40|30-36
 GPIO|**22** ou 14|14 (dig) e 8 (ana)|36|**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18

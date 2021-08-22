@@ -7,11 +7,11 @@ Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinh
 
 <>|Arduino UNO|Edukit Redfox|Franzininho WiFi|ESP32
 ---|---|---|---|---
-Corrente|40 mA|||220 mA
+Corrente|40 mA||<220 mA|220 mA
 Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core 32-bit LX6
 Arquitetura(bits)|8||32|32
 Clock (MHz)|16||240|160-240
-Bluetooth|Não|||Clássico e BLE
+Bluetooth|Não||Não|Clássico e BLE
 WiFi (b,g,n)|Não|||Sim
 SRAM (KBytes)|2||320|520
 EEPROM (KBytes)|1||128|448

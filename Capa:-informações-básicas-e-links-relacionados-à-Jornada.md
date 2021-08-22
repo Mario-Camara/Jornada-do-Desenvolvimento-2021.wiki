@@ -19,7 +19,7 @@ Bluetooth|Não||Não|Clássico e BLE
 WiFi (b,g,n)|Não||Sim|Sim
 SRAM (KBytes)|2||320|512
 EEPROM (KBytes)|1||128|448
-Flash|32 KB|||**4 MB** ou ?16?
+Flash|32 KB|||**4**, 8 ou 16 MB
 Qtde pinos|||40|30-36
 GPIO|**22** ou 14||36|**25 (todos PWM)** ou ?34-36?
 DAC|0|||2

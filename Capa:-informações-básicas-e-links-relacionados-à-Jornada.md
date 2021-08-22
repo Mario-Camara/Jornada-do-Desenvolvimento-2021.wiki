@@ -9,7 +9,7 @@ Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinh
 ---|---|---|---|---
 Corrente|40 mA||<220 mA|220 mA
 Processador|ATmega328P||Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
-Módulo|||[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|ESP-WROOM-32
+Módulo|||[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|[ESP-WROOM-32](https://www.espressif.com/en/products/modules/esp32)
 Arquitetura(bits)|8||32|32
 Clock (MHz)|16||240|160-240
 Bluetooth|Não||Não|Clássico e BLE

@@ -13,9 +13,10 @@ Arquitetura(bits)|8||32|32
 Clock (MHz)|16||240|160-240
 Bluetooth|Não||Não|Clássico e BLE
 WiFi (b,g,n)|Não||Sim|Sim
-SRAM (KBytes)|2||320|520
+SRAM (KBytes)|2||320|512
 EEPROM (KBytes)|1||128|448
 Flash|32 KB|||**4 MB** ou ?16?
+Qtde pinos|||40|30-36
 GPIO|**22** ou 14||36|**25 (todos PWM)** ou ?34-36?
 DAC|0|||2
 ADC|6|||18

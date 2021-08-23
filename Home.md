@@ -50,7 +50,7 @@ Outra informação crucial é o **pinout** da placa de desenvolvimento, ei-la no
 
 ## 3. LINKS RELACIONADOS À JORNADA
 
-- [Resumo da PRIMEIRA ETAPA com vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
+- [Resumo da PRIMEIRA ETAPA com os vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
 - Concurso Cultural. Não perca de vista o [Regulamento](https://www.newtoncbraga.com.br/arquivos/regulamento.pdf). 
 - [Franzininho-WiFi](https://www.embarcados.com.br/franzininho-wifi/). Ver complemento no [Github Franzininho-WiFi](https://github.com/Franzininho/Franzininho-WIFI)

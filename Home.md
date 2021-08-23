@@ -7,7 +7,7 @@ Neste espaço as ideias, esboços do projeto e resultados das etapas de trabalho
 
 ### 1.1 Comparativo de recursos
 
-Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais, de modo a "melhorar o sentimento" e discernimento dos recursos que se dispõe. Esta é a proposta da tabela a seguir (em elaboração):
+Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais no mercado, de modo a "melhorar o sentimento" e discernimento dos recursos que se dispõe. Esta é a proposta da tabela a seguir (em elaboração):
 
 <...>|Arduino UNO|Edukit Redfox|Franzininho-WiFi|ESP32 DevKit V1
 ---|:---:|:---:|:---:|:---:

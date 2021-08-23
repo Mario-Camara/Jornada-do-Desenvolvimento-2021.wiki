@@ -31,7 +31,7 @@ Rcs adicionais na placa de desenvolvimento||Sigfox (HT32SX)|Led RGB|
 
 ### 1.2 Pinagem da placa de desenvolvimento
 
-Outra informação crucial é o **pinout** da placa de desenvolvimento, ei-la no caso do Franzinho-WiFi:
+Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento, ei-la no caso do Franzinho-WiFi:
 ![Pinagem](https://github.com/Mario-Camara/Jornada-do-Desenvolvimento-2021/blob/main/Pinagem_Franzininho-WiFi.jpg?raw=true)
 
 ***

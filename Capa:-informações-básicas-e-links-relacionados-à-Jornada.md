@@ -1,4 +1,4 @@
-# Bem-vindo à Jornada-do-Desenvolvimento-2021 wiki!
+# Bem-vindo ao **"Diário de Bordo" (Wiki) da Jornada-do-Desenvolvimento-2021!**
 
 ***
 

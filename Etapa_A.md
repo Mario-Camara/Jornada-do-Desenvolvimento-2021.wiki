@@ -20,6 +20,6 @@ Etapa_A:
 
 ### 3.4 Resultados
 
-## 4. CONCLUSÂO
+## 4. CONCLUSÃO
 
 ## 5. SAIBA MAIS OU FONTES CONSULTADAS

@@ -1,4 +1,5 @@
 # Bem-vindo ao **"Diário de Bordo" (Wiki) da Jornada-do-Desenvolvimento-2021!**
+Neste espaço as ideias, esboços do projeto e resultado das etapa de trabalho são anotadas.
 
 ***
 

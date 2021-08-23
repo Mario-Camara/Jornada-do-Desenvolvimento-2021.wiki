@@ -1,11 +1,25 @@
 # Bem-vindo ao **"Diário de Bordo" (Wiki) da Jornada-do-Desenvolvimento-2021!**
+
 Projeto:
+
 Etapa_A: 
 
 ***
 
 ## 1. INTRODUÇÃO
 
-## 2. RECU
+## 2. RECURSOS NECESSÁRIOS
 
-### 1.1 Comparativo de recursos
+## 3. DESENVOLVIMENTO
+
+### 3.1 Esquemático
+
+### 3.2 Código
+
+### 3.3 Compilação
+
+### 3.4 Resultados
+
+## 4. CONCLUSÂO
+
+## 5. SAIBA MAIS OU FONTES CONSULTADAS

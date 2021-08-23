@@ -40,7 +40,7 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 ## 2. PROPOSTAS DE PROJETO
 
 ### 2.1 Link para lista dos projetos selecionados
-(Até 4 Set: avaliação das propostas)
+(Até 4 Set: avaliação das propostas e divulgação dos selecionados)
 
 ### 2.2 Este projeto
 (Em elaboração: **"gestão e medição de consumo de gás"**)

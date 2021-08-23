@@ -10,7 +10,7 @@ Neste espaço as ideias, esboços do projeto e resultados das etapas de trabalho
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais, de modo a "melhorar o sentimento" e discernimento dos recursos que se dispõe. Esta é a proposta da tabela a seguir (em elaboração):
 
 <...>|Arduino UNO|Edukit Redfox|Franzininho-WiFi|ESP32 DevKit V1
----|---|---|---|---
+---|:---:|:---:|:---:|:---:
 Corrente|40 mA /pin|40 mA /pin|< 220 mA|220 mA
 Microcontrolador|ATmega328P|ATmega328|Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
 Módulo|Arduino UNO|Arduino Nano V3|[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|[ESP-WROOM-32](https://www.espressif.com/en/products/modules/esp32)

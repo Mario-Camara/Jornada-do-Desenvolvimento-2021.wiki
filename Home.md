@@ -1,5 +1,5 @@
 # Bem-vindo ao **"Diário de Bordo" (Wiki) da Jornada-do-Desenvolvimento-2021!**
-Neste espaço as ideias, esboços do projeto e resultados das etapas de trabalho, referentes ao projeto **"gestão e medição de consumo de gás"**, serão anotados.
+Este espaço visa corroborar com o **Concurso Cultural**; tratando-se de um repositório no qual as ideias, esboços do projeto e resultados das etapas de trabalho, referentes ao projeto **"gestão e medição de consumo de gás"**, serão anotados.
 
 ***
 

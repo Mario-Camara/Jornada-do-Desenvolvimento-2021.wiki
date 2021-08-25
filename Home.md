@@ -4,7 +4,7 @@ Este espaço visa corroborar com o **Concurso Cultural**; tratando-se de um repo
 
 ***
 
-##1. INFORMAÇÕES BÁSICAS
+## 1. INFORMAÇÕES BÁSICAS
 
 **1.1 Comparativo de recursos**
 
@@ -38,7 +38,7 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 ***
 
 
-##2. PROPOSTAS DE PROJETO
+## 2. PROPOSTAS DE PROJETO
 
 **2.1 Link para lista dos projetos selecionados**
 (Até 4 Set: avaliação das propostas e divulgação dos selecionados)
@@ -49,7 +49,7 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 ***
   
 
-##3. LINKS RELACIONADOS À JORNADA
+## 3. LINKS RELACIONADOS À JORNADA
 
 - [Resumo da PRIMEIRA ETAPA com os vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)

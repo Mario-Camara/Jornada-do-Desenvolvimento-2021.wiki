@@ -4,9 +4,9 @@ Este espaço visa corroborar com o **Concurso Cultural**; tratando-se de um repo
 
 ***
 
-## 1. INFORMAÇÕES BÁSICAS
+1. INFORMAÇÕES BÁSICAS
 
-### 1.1 Comparativo de recursos
+1.1 Comparativo de recursos
 
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais no mercado, de modo a "melhorar o sentimento" e discernimento dos recursos que se dispõe. Esta é a proposta da tabela a seguir **(em elaboração)**:
 
@@ -30,7 +30,7 @@ Qtde pinos na placa|||40|30-36
 Rcs adicionais na placa de desenvolvimento||Sigfox (HT32SX)|Led RGB|
 
 
-### 1.2 Pinagem da placa de desenvolvimento
+1.2 Pinagem da placa de desenvolvimento
 
 Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento, ei-la no caso do Franzinho-WiFi:
 ![Pinagem](https://github.com/Mario-Camara/Jornada-do-Desenvolvimento-2021/blob/main/Pinagem_Franzininho-WiFi.jpg?raw=true)
@@ -38,18 +38,18 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 ***
 
 
-## 2. PROPOSTAS DE PROJETO
+2. PROPOSTAS DE PROJETO
 
-### 2.1 Link para lista dos projetos selecionados
+2.1 Link para lista dos projetos selecionados
 (Até 4 Set: avaliação das propostas e divulgação dos selecionados)
 
-### 2.2 Este projeto
+2.2 Este projeto
 (Em elaboração: **"gestão e medição de consumo de gás"**)
 
 ***
   
 
-## 3. LINKS RELACIONADOS À JORNADA
+3. LINKS RELACIONADOS À JORNADA
 
 - [Resumo da PRIMEIRA ETAPA com os vídeos](https://www.embarcados.com.br/jornada-do-desenvolvimento-mouser-electronics/)
 - Link para a plataforma de inscrições: [SYMPLA](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)

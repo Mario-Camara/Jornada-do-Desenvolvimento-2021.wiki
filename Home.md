@@ -21,7 +21,7 @@ Bluetooth|Não|Não|Não|Clássico e BLE
 WiFi (802.11b,g,n)|Não|Não|Sim|Sim
 SRAM (KBytes)|2|2|320+16(RTC)|520+16(RTC)
 ROM (KBytes)|1|1|128|448
-Flash/[PSRAM]|32 KB|32 KB||**4**, 8 ou 16 MB
+Flash/[PSRAM]|32 KB|32 KB|0, 2 ou 4 MB / [0 ou 2 MB]|**4**, 8 ou 16 MB
 Nr GPIO placa/[módulo]|**22** ou 14|14 (dig) e 8 (ana)|36/[43]|25 (todos PWM)/[34]
 DAC|0||2 × 8-bit|2 × 8-bit
 ADC|6||2 × 13-bit SAR, até 20 Ch|12-bit SAR, até 18 Ch

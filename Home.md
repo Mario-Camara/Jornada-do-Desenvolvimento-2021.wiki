@@ -23,8 +23,8 @@ SRAM (KBytes)|2|2|320+16(RTC)|520+16(RTC)
 ROM (KBytes)|1|1|128|448
 Flash|32 KB|32 KB||**4**, 8 ou 16 MB
 GPIO|**22** ou 14|14 (dig) e 8 (ana)|36|**25 (todos PWM)** ou ?34-36?
-DAC|0|||2
-ADC|6|||18
+DAC|0||2 × 8-bit|2 × 8-bit
+ADC|6||2 × 13-bit SAR, até 20 ch|12-bit SAR, até 18 ch
 Interfaces|SPI, I2C(TWI) e UART|||SPI, I2C, UART, I2S e CAN
 Qtde pinos na placa|||40|30-36
 Rcs adicionais na placa de desenvolvimento||Sigfox (HT32SX)|Led RGB|

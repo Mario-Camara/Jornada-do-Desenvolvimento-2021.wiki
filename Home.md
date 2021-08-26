@@ -19,7 +19,7 @@ Arquitetura (bits)|8|8|32|32
 Clock (MHz)|16|16|até 240|160-240
 Bluetooth|Não|Não|Não|Clássico e BLE
 WiFi (802.11b,g,n)|Não|Não|Sim|Sim
-SRAM (KBytes)|2|2|320|512
+SRAM (KBytes)|2|2|320+16(RTC)|512
 ROM (KBytes)|1|1|128|448
 Flash|32 KB|32 KB||**4**, 8 ou 16 MB
 GPIO|**22** ou 14|14 (dig) e 8 (ana)|36|**25 (todos PWM)** ou ?34-36?

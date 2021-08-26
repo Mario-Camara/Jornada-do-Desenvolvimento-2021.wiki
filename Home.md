@@ -25,7 +25,7 @@ Flash|32 KB|32 KB||**4**, 8 ou 16 MB
 GPIO placa [módulo]|**22** ou 14|14 (dig) e 8 (ana)|36 [43]|**25 (todos PWM) [34]
 DAC|0||2 × 8-bit|2 × 8-bit
 ADC|6||2 × 13-bit SAR, até 20 Ch|12-bit SAR, até 18 Ch
-Interfaces|SPI, I2C(TWI) e UART||14× touch; 4× SPI; 1× I2S; 2× I2C; 2× UART; RMT(TX/RX);LED PWM, até 8 Ch|10× touch; 4× SPI; 2× I2S; 2× I2C; 3× UART; 1 host (SD/eMMC/SDIO); 1 slave (SDIO/SPI); Ethernet MAC interface with dedicated DMA and IEEE 1588 support; TWAI® (CAN); IR(TX/RX); Motor PWM; LED PWM, até 16 Ch; Hall sensor
+Interfaces|SPI, I2C(TWI) e UART||14× touch; 4× SPI; 1× I2S; 2× I2C; 2× UART; RMT(TX/RX); LED PWM, até 8 Ch|10× touch; 4× SPI; 2× I2S; 2× I2C; 3× UART; 1 host (SD/eMMC/SDIO); 1 slave (SDIO/SPI); Ethernet MAC interface with dedicated DMA and IEEE 1588 support; TWAI® (CAN); IR(TX/RX); Motor PWM; LED PWM, até 16 Ch; Hall sensor
 Qtde pinos na placa|||40|30 ou 36
 Rcs adicionais na placa de desenvolvimento||Sigfox (HT32SX)|Led RGB|
 

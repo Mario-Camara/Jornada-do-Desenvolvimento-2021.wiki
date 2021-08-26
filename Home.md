@@ -21,8 +21,8 @@ Bluetooth|Não|Não|Não|Clássico e BLE
 WiFi (802.11b,g,n)|Não|Não|Sim|Sim
 SRAM (KBytes)|2|2|320+16(RTC)|520+16(RTC)
 ROM (KBytes)|1|1|128|448
-Flash|32 KB|32 KB||**4**, 8 ou 16 MB
-GPIO placa [módulo]|**22** ou 14|14 (dig) e 8 (ana)|36 [43]|25 (todos PWM) [34]
+Flash/[PSRAM]|32 KB|32 KB||**4**, 8 ou 16 MB
+GPIO placa/[módulo]|**22** ou 14|14 (dig) e 8 (ana)|36/[43]|25 (todos PWM)/[34]
 DAC|0||2 × 8-bit|2 × 8-bit
 ADC|6||2 × 13-bit SAR, até 20 Ch|12-bit SAR, até 18 Ch
 Interfaces avançadas|SPI, I2C(TWI) e UART||14× touch; 4× SPI; 1× I2S; 2× I2C; 2× UART; RMT(TX/RX); LED PWM, até 8 Ch; 1× full-speed USB OTG; 1× temp sensor; 1× DVP 8/16 camera interface (I2S); 1× LCD interface (8-bit serial RGB/8080/6800)(SPI2); 1× LCD interface (8/16/24-bit parallel)(I2S); 1× TWAI® (CAN)|10× touch; 4× SPI; 2× I2S; 2× I2C; 3× UART; 1 host (SD/eMMC/SDIO); 1 slave (SDIO/SPI); Ethernet MAC interface with dedicated DMA and IEEE 1588 support; TWAI® (CAN); IR(TX/RX); Motor PWM; LED PWM, até 16 Ch; Hall sensor

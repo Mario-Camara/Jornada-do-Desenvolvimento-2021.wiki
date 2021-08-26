@@ -14,7 +14,7 @@ Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinh
 ---|:---:|:---:|:---:|:---:
 Corrente|40 mA /pin|40 mA /pin|< 220 mA|220 mA
 Microcontrolador|ATmega328P|ATmega328|Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
-Módulo|Arduino UNO|Arduino Nano V3|[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|[ESP-WROOM-32](https://www.espressif.com/en/products/modules/esp32)
+Módulo|Arduino UNO|Arduino Nano V3|[ESP32-S2](https://www.espressif.com/en/products/socs/esp32-s2)|[ESP-WROOM-32](https://www.espressif.com/sites/default/files/documentation/esp32-s2_datasheet_en.pdf)
 Arquitetura (bits)|8|8|32|32
 Clock (MHz)|16|16|240|160-240
 Bluetooth|Não|Não|Não|Clássico e BLE

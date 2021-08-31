@@ -11,7 +11,7 @@ Etapa_A.0: estrutura dos dados (payload) a serem armazenados e transmitidos
 Esta etapa ter sido elegida o marco zero não é por acaso, pois representa a definição da estrutura de dados (payload) a ser utilizada em todas as demais etapas.
 
 Para tanto, adotaremos as seguintes premissas:
-* otimizar a eficiência do payload, transmitindo apenas dados relevantes (sem ALIAS ou marcações), abrindo mão de ferramentas facilitadores: ArduinoJSON ou CayenneLPP;
+* otimizar a eficiência do payload, transmitindo apenas dados relevantes (sem ALIAS ou marcações), abrindo mão de ferramentas facilitadoras: ArduinoJSON ou CayenneLPP;
 * se preocupar unicamente com uplinks (dados que trafegam do end-devices para a rede TTN);
 * explorar as mais diversas possibilidades de tipos de dados (words, bytes e bits); e
 * ter ciência do patamar máximo de 51 bytes por transmissão. 

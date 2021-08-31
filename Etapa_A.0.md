@@ -50,3 +50,5 @@ typedef struct __attribute__((__packet__)){
 ## 4. CONCLUSÃO
 
 ## 5. REFERÊNCIAS CONSULTADAS
+
+* [Payload Formatters- The Things Stack for LoRaWAN](https://www.thethingsindustries.com/docs/integrations/payload-formatters/)

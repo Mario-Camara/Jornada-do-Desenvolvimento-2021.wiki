@@ -16,7 +16,7 @@ Para tanto, adotaremos as seguintes premissas:
 * explorar as mais diversas possibilidades de formatos de dados (words, bytes e bits); e
 * ter ciência do patamar máximo de 51 bytes por transmissão. 
 
-Outra consideração, ao ser enviada uma mensagem LoRaWAN, além do payload segue junto o número da porta. Esta informação, a qual será denominada **events**, terá por finalidade informar a origem do evento: 
+Outra consideração, ao ser enviada uma mensagem LoRaWAN, além do payload segue junto o número da porta. Esta informação (variável), a qual será denominada **events**, terá por finalidade informar a origem do evento: 
 
 `var events = {1: "interval", 2: "button", 3: "sensorGás", 4: "PIR"};`
 

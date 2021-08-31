@@ -13,7 +13,7 @@ Esta etapa ter sido elegida o marco zero não é por acaso, pois representa a de
 Para tanto, adotaremos as seguintes premissas:
 * otimizar a eficiência do payload, transmitindo apenas dados relevantes (sem ALIAS ou marcações), abrindo mão de ferramentas facilitadoras: ArduinoJSON ou CayenneLPP;
 * se preocupar unicamente com uplinks (dados que trafegam do end-devices para a rede TTN);
-* explorar as mais diversas possibilidades de tipos de dados (words, bytes e bits); e
+* explorar as mais diversas possibilidades de formatos de dados (words, bytes e bits); e
 * ter ciência do patamar máximo de 51 bytes por transmissão. 
 
 ## 2. RECURSOS NECESSÁRIOS

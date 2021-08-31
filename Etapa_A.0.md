@@ -17,6 +17,7 @@ Para tanto, adotaremos as seguintes premissas:
 * ter ciência do patamar máximo de 51 bytes por transmissão. 
 
 Outra consideração, ao ser enviada uma mensagem LoRaWAN, além do payload segue junto o número da porta. Esta informação, a qual será denominada **evento**, servirá para informar a origem do evento: 
+
 `var events = {1: "interval", 2: "button", 3: "sensorGás", 4: "PIR"};`
 
 

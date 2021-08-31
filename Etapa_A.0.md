@@ -2,7 +2,7 @@
 
 Projeto: gestão e medição de consumo de gás
 
-Etapa_A.0: estrutura dos dados (payload) a serem armazenados e transmitidos 
+Etapa_A.0: estrutura dos dados (payload) a ser armazenado e transmitido 
 
 ***
 

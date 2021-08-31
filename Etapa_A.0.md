@@ -16,6 +16,9 @@ Para tanto, adotaremos as seguintes premissas:
 * explorar as mais diversas possibilidades de formatos de dados (words, bytes e bits); e
 * ter ciência do patamar máximo de 51 bytes por transmissão. 
 
+Outra consideração, além do payload segue na mensagem transmitida o número da porta. Esta informação a qual será denominada **evento**, servirá para informar a origem do evento:  `var events = {1: "interval", 2: "button", 3: "sensorGás", 4: "PIR"};`
+
+
 ## 2. RECURSOS NECESSÁRIOS
 
 ## 3. DESENVOLVIMENTO

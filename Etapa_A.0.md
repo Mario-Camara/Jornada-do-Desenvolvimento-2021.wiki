@@ -11,14 +11,14 @@ Etapa_A.0: estrutura dos dados (payload) a ser armazenado e transmitido
 Esta etapa ter sido elegida o marco zero não é por acaso, pois representa a definição da estrutura (payload) que dará suporte a coleta de dados de todas as demais etapas.
 
 Para tanto, adotaremos as seguintes premissas:
-* otimizar a eficiência do payload, transmitindo apenas dados relevantes (sem ALIAS ou marcações), abrindo mão de ferramentas facilitadoras: ArduinoJSON ou CayenneLPP;
+* otimizar a eficiência do payload, transmitindo apenas dados relevantes (sem ALIAS ou marcações), abrindo mão de ferramentas facilitadoras: [ArduinoJSON](https://arduinojson.org/) ou [CayenneLPP](https://developers.mydevices.com/cayenne/docs/lora/#lora);
 * se preocupar unicamente com uplinks (dados que trafegam do end-devices para a rede TTN);
 * explorar as mais diversas possibilidades de formatos de dados (words, bytes e bits); e
 * ter ciência do patamar máximo de 51 bytes por transmissão. 
 
 Outra consideração, ao ser enviada uma mensagem LoRaWAN, além do payload segue junto o número da porta. Esta informação (variável), a qual será denominada **events**, terá por finalidade informar a origem do evento: 
 
-`var events = {1: "interval", 2: "button", 3: "sensorGás", 4: "PIR"};`
+`var events = {1: "interval", 2: "PIR", 3: "button", 4: "sensorGás"};`
 
 
 ## 2. RECURSOS NECESSÁRIOS

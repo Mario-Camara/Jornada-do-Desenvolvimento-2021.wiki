@@ -47,7 +47,7 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 **2.2 Este projeto**
 (Em elaboração: **"gestão e medição de consumo de gás"**)
 
-Pois é ... não rolou a química para este projeto. Mas, um NÃO faz parte do jogo e vamos ter que reprojetar com um outra placa. O trabalho seguirá com a placa ESP32 DevKit V1.
+Pois é ... não rolou a química para este projeto. Mas, um NÃO faz parte do jogo e vamos ter que reprojetar com um outra placa. O trabalho seguirá com a placa ESP32 DevKit V1 e - pessoal - não percam as duas oficinas online (Hands-On).
 
 ***
   

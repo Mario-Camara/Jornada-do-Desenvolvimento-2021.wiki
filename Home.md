@@ -49,6 +49,8 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 
 Pois é ... não rolou a química para este projeto. Mas, um NÃO faz parte do jogo e vamos ter que reprojetar com um outra placa. O trabalho seguirá com a placa ESP32 DevKit V1 e - pessoal - não percam as duas oficinas online (Hands-On).
 
+![Segunda Etapa: Hands On](https://www.embarcados.com.br/wp-content/uploads/2021/08/Site-Jornada-1200x675-2.png)
+
 ***
   
 

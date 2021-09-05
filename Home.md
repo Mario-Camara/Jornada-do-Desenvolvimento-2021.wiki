@@ -42,7 +42,7 @@ Outra informação crucial é o **pinout** (pinagem) da placa de desenvolvimento
 
 **2.1 Link para lista dos projetos selecionados**
 (Até 4 Set: avaliação das propostas e divulgação dos selecionados)
-* [Parabéns ao contemplado!](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
+* [Parabéns aos contemplados!](https://www.sympla.com.br/jornada-do-desenvolvimento__1239330)
 
 **2.2 Este projeto**
 (Em elaboração: **"gestão e medição de consumo de gás"**)

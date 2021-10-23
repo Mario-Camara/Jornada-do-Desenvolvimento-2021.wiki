@@ -29,6 +29,8 @@ Interfaces avançadas|SPI, I2C(TWI) e UART||14× touch; 4× SPI; 1× I2S; 2× I2
 Qtde pinos na placa|||40|30 ou 36
 Rcs adicionais na placa de desenvolvimento||Sigfox (HT32SX)|Led RGB|
 
+Outra possibilidade muito interessante: [product-comparison](https://products.espressif.com/#/product-comparison)
+
 
 **1.2 Pinagem da placa de desenvolvimento**
 

@@ -10,7 +10,7 @@ Este espaço visa corroborar com o **Concurso Cultural**; tratando-se de um repo
 
 Uma das primeiras necessidades para entender as placas (EduKit Redfox e Franzinhinho-WiFi) propostas para o desenvolvimento do projeto é compará-las com soluções mais usuais no mercado, de modo a "melhorar o sentimento" e discernimento dos recursos que se dispõe. Esta é a proposta da tabela a seguir **(em elaboração)**:
 
-<...>|Arduino UNO|Edukit Redfox|Franzininho-WiFi[Docs](https://franzininho.github.io/docs-franzininho-site/docs) e [github](https://github.com/orgs/Franzininho/repositories)|ESP32 DevKit V1
+<...>|Arduino UNO|Edukit Redfox|Franzininho-WiFi ([Docs](https://franzininho.github.io/docs-franzininho-site/docs) e [github](https://github.com/orgs/Franzininho/repositories))|ESP32 DevKit V1
 ---|:---:|:---:|:---:|:---:
 Corrente|40 mA /pin|40 mA /pin|< 220 mA|220 mA
 Microcontrolador|ATmega328P|ATmega328|Xtensa® Single-Core LX7|Xtensa® Dual-Core LX6
